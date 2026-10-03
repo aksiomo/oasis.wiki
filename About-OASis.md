@@ -1,1 +1,0 @@
-OASis is a opensource OA System.

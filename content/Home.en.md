@@ -14,4 +14,3 @@ An office automation (OA) system centered on projects and tasks, with automation
 + [Design Resources](Design-Sources.en)
 + [About Us](About-Us.en)
 + [Development Notes](Modules.en)
-+ [Projects and Tasks](Project-And-Tasks.en)

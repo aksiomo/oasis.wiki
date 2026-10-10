@@ -4,7 +4,7 @@
 
 ## 数据库表结构设计
 
-![基础表结构设计](assets/oasis-base-relations.jpg)
+![基础表结构设计](assets/relations/oasis-base-relations.jpg)
 
 图中实体均带**基础元数据**（标识、名称、创建/更新时间等公共字段）。关系如下：
 

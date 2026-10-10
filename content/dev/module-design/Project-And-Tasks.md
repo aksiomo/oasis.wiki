@@ -25,7 +25,7 @@
 
 两种流转可以同时进行，例如在指派新负责人的同时修改了任务状态。
 
-![任务流转示例](/assets/illustrations/module-design-project-and-tasks/task-flow.jpg)
+![任务流转示例](assets/illustrations/module-design-project-and-tasks/task-flow.jpg)
 
 ### 任务状态
 
@@ -33,7 +33,7 @@
 
 除初始状态只有后续状态外，其他的每个状态都有至少一个前置状态，和零个或若干个后续状态。任务进行状态流转时，只能从当前状态流转到指定的后续状态。
 
-![状态设计示例](/assets/illustrations/module-design-project-and-tasks/status-design.jpg)
+![状态设计示例](assets/illustrations/module-design-project-and-tasks/status-design.jpg)
 
 ### 任务评论
 

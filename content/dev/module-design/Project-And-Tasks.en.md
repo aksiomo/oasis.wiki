@@ -25,7 +25,7 @@ Tasks can flow. Flow has two kinds:
 
 Both kinds of flow can happen at the same time, e.g. assigning new assignees while also changing the task status.
 
-![Task flow example](/assets/illustrations/module-design-project-and-tasks/task-flow.jpg)
+![Task flow example](assets/illustrations/module-design-project-and-tasks/task-flow.jpg)
 
 ### Task Status
 
@@ -33,7 +33,7 @@ Each project has its own status system, with at least one status, applied to all
 
 Except for the initial status, which only has successor statuses, every other status has at least one predecessor and zero or more successors. When a task undergoes status flow, it can only move from the current status to a designated successor status.
 
-![Status design example](/assets/illustrations/module-design-project-and-tasks/status-design.jpg)
+![Status design example](assets/illustrations/module-design-project-and-tasks/status-design.jpg)
 
 ### Task Comments
 

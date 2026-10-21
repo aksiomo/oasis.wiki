@@ -1,0 +1,181 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="J39qXwCfi9zZUC1ZLyXY">
+    <mxGraphModel dx="1231" dy="680" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Om5WdBLWKAhHas563tDw-3" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="开始&lt;br&gt;&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="96" x="111" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-5" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="输入邮箱/手机" vertex="1">
+          <mxGeometry height="50" width="96" x="111" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-11" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="输入默认密码" vertex="1">
+          <mxGeometry height="50" width="96" x="111" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-16" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-17" connectable="0" parent="Om5WdBLWKAhHas563tDw-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="有" vertex="1">
+          <mxGeometry relative="1" x="-0.2348" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-19" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-21" connectable="0" parent="Om5WdBLWKAhHas563tDw-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="无" vertex="1">
+          <mxGeometry relative="1" x="-0.2333" y="-3" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="登录有无风险" vertex="1">
+          <mxGeometry height="60" width="96" x="111" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-23" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-24" connectable="0" parent="Om5WdBLWKAhHas563tDw-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="0.0455" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-25" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-26" connectable="0" parent="Om5WdBLWKAhHas563tDw-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="0.056" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="验证是否通过" vertex="1">
+          <mxGeometry height="60" width="96" x="251" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-12" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="环境风险评估" vertex="1">
+          <mxGeometry height="50" width="96" x="111" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-20" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="过防恶意验证" vertex="1">
+          <mxGeometry height="50" width="96" x="251" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-28" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="修改登录密码" vertex="1">
+          <mxGeometry height="50" width="96" x="111" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-30" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="验证现有登录方式" vertex="1">
+          <mxGeometry height="50" width="96" x="111" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-32" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="验证另一登录方式" vertex="1">
+          <mxGeometry height="50" width="96" x="111" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-31" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="进入系统" vertex="1">
+          <mxGeometry height="50" width="96" x="111" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-35" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-33" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="开始&lt;br&gt;&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="96" x="601" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-37" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="输入邮箱/手机" vertex="1">
+          <mxGeometry height="50" width="96" x="601" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-39" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="输入密码" vertex="1">
+          <mxGeometry height="50" width="96" x="601" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-43" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="环境风险评估" vertex="1">
+          <mxGeometry height="50" width="96" x="601" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-50" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-52" connectable="0" parent="Om5WdBLWKAhHas563tDw-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="有" vertex="1">
+          <mxGeometry relative="1" x="0.2263" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-56" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-55">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="717" y="585" />
+              <mxPoint x="717" y="825" />
+              <mxPoint x="649" y="825" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-57" connectable="0" parent="Om5WdBLWKAhHas563tDw-56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="无" vertex="1">
+          <mxGeometry relative="1" x="-0.2243" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-40" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="登录有无风险" vertex="1">
+          <mxGeometry height="60" width="96" x="601" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-53" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="过防恶意验证" vertex="1">
+          <mxGeometry height="50" width="96" x="531" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-58" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-55">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="579" y="825" />
+              <mxPoint x="649" y="825" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-59" connectable="0" parent="Om5WdBLWKAhHas563tDw-58" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="-0.746" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-60" edge="1" parent="1" source="Om5WdBLWKAhHas563tDw-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Om5WdBLWKAhHas563tDw-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-61" connectable="0" parent="Om5WdBLWKAhHas563tDw-60" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.0713" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-42" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="验证是否通过" vertex="1">
+          <mxGeometry height="60" width="96" x="531" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="Om5WdBLWKAhHas563tDw-55" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="进入系统" vertex="1">
+          <mxGeometry height="50" width="96" x="601" y="885" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

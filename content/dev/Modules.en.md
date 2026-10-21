@@ -4,7 +4,7 @@ Informal notes kept while organizing requirements during development.
 
 ## Database Schema Design
 
-![Base schema design](assets/oasis-base-relations.jpg)
+![Base schema design](assets/relations/oasis-base-relations.jpg)
 
 Every entity carries **base metadata** (id, name, created/updated timestamps, etc.). Relations:
 
@@ -37,4 +37,5 @@ Split into identity/permission and project/task, matching the diagram.
 - **Task**: nestable (subtask group); holds current status.
 - **Task status**: directed state machine with previous / next status.
 
++ [Users and Auth](User-And-Auth.en)
 + [Projects and Tasks](Project-And-Tasks.en)

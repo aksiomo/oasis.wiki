@@ -5,6 +5,7 @@
 + [设计资源](Design-Sources)
 + [关于我们](About-Us)
 + [开发过程文档](Modules)
++ [用户和权限](User-And-Auth)
 + [项目和任务](Project-And-Tasks)
 
 ## English
@@ -14,4 +15,5 @@
 + [Design Resources](Design-Sources.en)
 + [About Us](About-Us.en)
 + [Development Notes](Modules.en)
++ [Users and Permissions](User-And-Auth.en)
 + [Projects and Tasks](Project-And-Tasks.en)
